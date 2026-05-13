@@ -1,0 +1,15 @@
+be21bc558e24c83c202f8b7d1dcce7db *DESCRIPTION
+286eb6decbefbf5ddb3a1ed71b41bcbe *NAMESPACE
+4d4298e33305b0d3fb7909ca22d994f0 *R/3dGroupedCircularBoxplot.R
+d5cdeb30d70656e2503428004c08e875 *R/CircularBoxplots-package.R
+73209aa24a4b73a2ecad5b5072e931ea *R/GroupedCircularBoxplot.R
+e81325305c884a2117812537a9ed3b48 *R/data.R
+4f7e3f5a853c476e83e2bf3274979df4 *README.md
+8faf250d78a120ba4c7ea2186efddd24 *build/partial.rdb
+fad72e2bdf4fd024eaca350fc1246ccd *data/deota.rda
+c93be22039cc049f1a20a0d785347051 *data/wind_direction.rda
+50d2074266a59a0bb8a0c35e2aa4fd91 *man/CircularBoxplots-package.Rd
+97c24dc5938bc1b0c79a90863aabd50f *man/GroupedCircularBoxplot.3D.Rd
+1a7ec2aeb4213d9b6879bf289ae526b2 *man/GroupedCircularBoxplot.Rd
+368707a7860156cd07e0b02d6cf02cdc *man/deota.Rd
+8be70df6eedc3ab8c8f7425a1397b21a *man/wind_direction.Rd
